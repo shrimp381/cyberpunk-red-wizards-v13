@@ -2,7 +2,7 @@
   "id": "cyberpunk-red-wizards",
   "title": "Cyberpunk RED Wizards",
   "description": "Character creation wizard for Cyberpunk RED. (Unofficial Foundry v13 compatibility patch of sudo-sein's module.)",
-  "version": "1.3.1-v13",
+  "version": "1.3.1-v13.1",
   "compatibility": {
     "minimum": "12",
     "verified": "13"
